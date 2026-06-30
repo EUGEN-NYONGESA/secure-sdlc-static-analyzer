@@ -13,7 +13,7 @@ worked example showing that formula applied to the graded lab.
 
 > **Result:** the lab script `static_final.py` was graded **50 / 50** in CodeGrade.
 
-![CodeGrade 50/50 result](c:\Users\eugen\OneDrive\Pictures\codegrade_50_50.png)
+![CodeGrade 50/50 result](screenshots/codegrade_50_50.png)
 
 ---
 
