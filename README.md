@@ -10,10 +10,10 @@ It contains the working tool, the documentation explaining how it was built, a
 **reusable pseudocode formula** for solving this whole class of problems, and a
 worked example showing that formula applied to the graded lab.
 
-> **Result:** the lab script `static_final.py` was graded **50 / 50** in
-> CodeGrade.
-> *(See `screenshots_codegrade_50_50.png` once added.)*
-[![codegrade-50-50](screenshot_codegrade_50_50.png)]
+
+> **Result:** the lab script `static_final.py` was graded **50 / 50** in CodeGrade.
+
+![CodeGrade 50/50 result](c:\Users\eugen\OneDrive\Pictures\codegrade_50_50.png)
 
 ---
 
